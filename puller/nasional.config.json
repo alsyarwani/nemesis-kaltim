@@ -1,0 +1,7 @@
+{
+  "endpoint": "https://sirup.inaproc.id/sirup/caripaketctr/search",
+  "referer": "https://sirup.inaproc.id/sirup/caripaketctr/index",
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+  "tahunAnggaran": 2026, "pageLength": 2000, "requestDelayMs": 1500, "maxRetries": 8,
+  "scope": "nasional", "lokasi": [ { "id": "", "nama": "Nasional" } ]
+}

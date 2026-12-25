@@ -1,0 +1,21 @@
+LISENSI BINARY — nemesis-puller
+================================
+
+Berkas biner `nemesis-puller` dirilis sebagai aset Release (BUKAN bagian source
+repo ini). Kode sumber scraper/analyzer di dalamnya TIDAK dibuka — disengaja,
+supaya celah akses data publik tidak gampang ditutup.
+
+Diizinkan (gratis, termasuk komersial):
+  - memakai biner untuk keperluan apa pun;
+  - menyalin & menyebarkan ulang biner APA ADANYA (tak diubah), sertakan berkas
+    lisensi ini.
+
+Tidak diizinkan:
+  - membongkar, mendekompilasi, atau merekayasa-balik biner;
+  - menjualnya sebagai produk sendiri atau menghapus atribusi.
+
+TANPA JAMINAN, disediakan "apa adanya"; penulis tak bertanggung jawab atas
+kerugian apa pun. Data berasal dari sumber publik (SIRUP/INAPROC) — patuhi
+ketentuan layanan sumber dan hukum yang berlaku.
+
+(c) 2026 Muhammad Syarwani.

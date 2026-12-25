@@ -1,0 +1,23 @@
+{
+  "endpoint": "https://sirup.inaproc.id/sirup/caripaketctr/search",
+  "detailEndpoint": "https://sirup.inaproc.id/sirup/rup/detailPaketPenyedia2020",
+  "referer": "https://sirup.inaproc.id/sirup/caripaketctr/index",
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+  "tahunAnggaran": 2026,
+  "pageLength": 500,
+  "requestDelayMs": 350,
+  "maxRetries": 5,
+  "scope": "kaltim",
+  "lokasi": [
+    { "id": 14903, "nama": "Samarinda (Kota)" },
+    { "id": 14902, "nama": "Balikpapan (Kota)" },
+    { "id": 14901, "nama": "Bontang (Kota)" },
+    { "id": 14898, "nama": "Kutai Kartanegara (Kab.)" },
+    { "id": 14896, "nama": "Kutai Timur (Kab.)" },
+    { "id": 14900, "nama": "Kutai Barat (Kab.)" },
+    { "id": 14897, "nama": "Berau (Kab.)" },
+    { "id": 14899, "nama": "Paser (Kab.)" },
+    { "id": 14908, "nama": "Penajam Paser Utara (Kab.)" },
+    { "id": 16065, "nama": "Mahakam Ulu (Kab.)" }
+  ]
+}

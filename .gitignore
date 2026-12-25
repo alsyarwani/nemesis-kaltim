@@ -1,0 +1,27 @@
+# ==== LAPISAN TERTUTUP: sumber teknik scrape/analyze (JANGAN dipublikasikan) ====
+puller/cli.mjs
+pipeline/scrape.mjs
+pipeline/analyze.mjs
+puller/dist/
+
+# ==== RAHASIA ====
+.env
+*.env
+
+# ==== INFRA KHUSUS (buka nama host/kontainer internal; jangan publik) ====
+pull-all.sh
+refresh-watcher.sh
+db/refresh-dashboard.sh
+agents/run.sh
+agents/README.md
+
+# ==== DATA BESAR / TURUNAN ====
+out/
+arsip/
+arsip-nasional/
+*.jsonl
+*.jsonl.gz
+*.gz
+*.sql
+db/load-*.sql
+node_modules/
